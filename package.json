@@ -1,0 +1,13 @@
+{
+  "name": "otp-proxy-render",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "nodemailer": "^6.9.15"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
